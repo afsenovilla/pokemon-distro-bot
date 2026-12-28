@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T12:32:10.041Z",
+  "generatedAt": "2026-12-28T13:51:42.007Z",
   "source": "https://github.com/projectpokemon/EventsGallery",
-  "filesScanned": 7697,
+  "filesScanned": 7698,
   "skippedNonPokemon": 309,
   "skippedNoSpeciesMatch": 1689,
-  "totalDistributions": 1831,
+  "totalDistributions": 1832,
   "entries": [
     {
       "id": "absol-gen3-rubi-zafiro-esmeralda-rojo-fuego-verde-hoja-never-top-20",
@@ -16679,25 +16679,25 @@
       "shiny": "always",
       "shinyLabel": "siempre",
       "shinySource": "wondercard",
-      "variantCount": 3,
+      "variantCount": 2,
       "representativeFile": "Gen 4/Wondercards/ENG/154 Pt - VGC 2009 Milotic (ENG).wc4",
       "ext": "wc4"
     },
     {
-      "id": "milotic-gen4-diamante-perla-platino-always-vgc-2009-milotic-fre",
+      "id": "milotic-gen4-diamante-perla-always-vgc-2009-milotic-uk-eng",
       "species": "Milotic",
       "speciesEs": "Milotic",
       "dexNumber": 350,
       "generation": 4,
-      "game": "Diamante/Perla/Platino",
-      "gameCode": "DPPt",
-      "event": "VGC 2009 Milotic (FRE)",
-      "region": "FRE",
+      "game": "Diamante/Perla",
+      "gameCode": "DP",
+      "event": "VGC 2009 Milotic (UK) (ENG)",
+      "region": "UK",
       "shiny": "always",
       "shinyLabel": "siempre",
       "shinySource": "wondercard",
-      "variantCount": 2,
-      "representativeFile": "Gen 4/Wondercards/FRE/179 DPPt - VGC 2009 Milotic (FRE).wc4",
+      "variantCount": 3,
+      "representativeFile": "Gen 4/Wondercards/ENG/179 DP - VGC 2009 Milotic (UK) (ENG).wc4",
       "ext": "wc4"
     },
     {
@@ -30078,6 +30078,23 @@
       "variantCount": 1,
       "representativeFile": "Gen 7/3DS/Wondercards/SPA/0650 US - Leyendas2018 Yveltal (SPA).wc7full",
       "ext": "wc7full"
+    },
+    {
+      "id": "yveltal-gen9-legends-z-a-always-kalos-shiny-yveltal",
+      "species": "Yveltal",
+      "speciesEs": "Yveltal",
+      "dexNumber": 717,
+      "generation": 9,
+      "game": "Legends: Z-A",
+      "gameCode": "ZA",
+      "event": "Kalos Shiny Yveltal",
+      "region": null,
+      "shiny": "always",
+      "shinyLabel": "siempre",
+      "shinySource": "nombre-de-archivo",
+      "variantCount": 1,
+      "representativeFile": "Gen 9/ZA/Wondercards/1614 ZA - Kalos Shiny Yveltal.wa9",
+      "ext": "wa9"
     },
     {
       "id": "zacian-gen8-espada-escudo-always-lancer-shiny-zacian",
